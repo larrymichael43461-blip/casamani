@@ -1,0 +1,9 @@
+{
+  "buildCommand": "pnpm build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "env": {
+    "VITE_APP_TITLE": "PrimeTrade Dashboard",
+    "VITE_APP_ID": "broker-dashboard"
+  }
+}
